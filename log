@@ -22,3 +22,21 @@ hashmap.c:72:18: error: assignment to ‘long int’ from ‘Pair *’ makes int
    72 |     map->current = x;
       |                  ^
 be28d1a
+Thu Apr 16 08:09:57 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:66:20: error: invalid operands to binary != (have ‘HashMap’ {aka ‘struct HashMap’} and ‘void *’)
+   66 |     while(map[pos] != NULL)
+      |           ~~~~~~~~ ^~
+      |              |
+      |              HashMap {aka struct HashMap}
+hashmap.c:71:16: error: incompatible types when assigning to type ‘HashMap’ {aka ‘struct HashMap’} from type ‘Pair *’
+   71 |     map[pos] = x;
+      |                ^
+hashmap.c:72:18: error: assignment to ‘long int’ from ‘Pair *’ makes integer from pointer without a cast [-Wint-conversion]
+   72 |     map->current = x;
+      |                  ^
+9bac795
