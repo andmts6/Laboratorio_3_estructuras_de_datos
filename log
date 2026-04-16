@@ -40,3 +40,13 @@ hashmap.c:72:18: error: assignment to ‘long int’ from ‘Pair *’ makes int
    72 |     map->current = x;
       |                  ^
 9bac795
+Thu Apr 16 08:12:04 PM UTC 2026: 
+ hashmap.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:72:18: error: assignment to ‘long int’ from ‘Pair *’ makes integer from pointer without a cast [-Wint-conversion]
+   72 |     map->current = x;
+      |                  ^
+6466d38

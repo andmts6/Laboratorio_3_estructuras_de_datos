@@ -63,12 +63,12 @@ void insertMap(HashMap * map, char * key, void * value)
     if(key==NULL) return;
     Pair *x = createPair(key, value);
     int pos = hash(key, map->capacity);
-    while(map[pos] != NULL)
+    while(map->buckets[pos] != NULL)
         {    
             if(pos==map->capacity) pos=0;
             pos ++;
         }
-    map[pos] = x;
+    map->buckets[pos] = x;
     map->current = x;
 
 }
