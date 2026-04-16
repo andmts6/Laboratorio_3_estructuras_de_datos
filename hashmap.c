@@ -48,9 +48,9 @@ HashMap * createMap(long capacity)
 {
     HashMap map;
     map->buckets = (Pair **) calloc(capacity, sizeof(Pair *));
-    *map->size = 0;
-    *map->capacity = capacity;
-    *map->current =0;
+    map->size = 0;
+    map->capacity = capacity;
+    map->current =0;
     return map;
 }
 

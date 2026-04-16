@@ -245,3 +245,29 @@ hashmap.c:55:1: error: control reaches end of non-void function [-Werror=return-
       | ^
 cc1: all warnings being treated as errors
 90d3cc0
+Thu Apr 16 08:35:32 PM UTC 2026: 
+ hashmap.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:50:8: error: invalid type argument of ‘->’ (have ‘HashMap’ {aka ‘struct HashMap’})
+   50 |     map->buckets = (Pair **) calloc(capacity, sizeof(Pair *));
+      |        ^~
+hashmap.c:51:8: error: invalid type argument of ‘->’ (have ‘HashMap’ {aka ‘struct HashMap’})
+   51 |     map->size = 0;
+      |        ^~
+hashmap.c:52:8: error: invalid type argument of ‘->’ (have ‘HashMap’ {aka ‘struct HashMap’})
+   52 |     map->capacity = capacity;
+      |        ^~
+hashmap.c:53:8: error: invalid type argument of ‘->’ (have ‘HashMap’ {aka ‘struct HashMap’})
+   53 |     map->current =0;
+      |        ^~
+hashmap.c:54:12: error: incompatible types when returning type ‘HashMap’ {aka ‘struct HashMap’} but ‘HashMap *’ {aka ‘struct HashMap *’} was expected
+   54 |     return map;
+      |            ^~~
+hashmap.c:55:1: error: control reaches end of non-void function [-Werror=return-type]
+   55 | }
+      | ^
+cc1: all warnings being treated as errors
+3b9ec47
