@@ -205,3 +205,17 @@ hashmap.c:50:5: error: conversion to non-scalar type requested
    50 |     *map->buckets = (Pair) calloc(capacity, sizeof(Pair));
       |     ^
 6f4bcec
+Thu Apr 16 08:34:49 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:50:18: error: ‘map’ is used uninitialized [-Werror=uninitialized]
+   50 |     map->buckets = (Pair **) calloc(capacity, sizeof(Pair *));
+      |     ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+hashmap.c:49:14: note: ‘map’ was declared here
+   49 |     HashMap *map;
+      |              ^~~
+cc1: all warnings being treated as errors
+2ae7ef0
