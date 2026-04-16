@@ -58,7 +58,18 @@ HashMap * createMap(long capacity) {
 //    c - Ingrese el par en la casilla que encontró.
 // No inserte claves repetidas. Recuerde que el arreglo es circular. Recuerde actualizar la variable size.
 
-void insertMap(HashMap * map, char * key, void * value) {
+void insertMap(HashMap * map, char * key, void * value) 
+{
+    if(key==NULL) return;
+    Pair *x = createPair(key, value);
+    int pos = hash(key);
+    while(map[pos] != NULL)
+        {    
+            if(pos==map->capacity) pos=0;
+            pos ++;
+        }
+    map[pos] = x;
+    map->current = x;
 
 }
 

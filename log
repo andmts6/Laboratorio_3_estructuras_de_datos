@@ -1,0 +1,24 @@
+Thu Apr 16 08:09:24 PM UTC 2026: 
+ hashmap.c | 13 ++++++++++++-
+ 1 file changed, 12 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:65:15: error: too few arguments to function ‘hash’
+   65 |     int pos = hash(key);
+      |               ^~~~
+hashmap.c:28:6: note: declared here
+   28 | long hash( char * key, long capacity) {
+      |      ^~~~
+hashmap.c:66:20: error: invalid operands to binary != (have ‘HashMap’ {aka ‘struct HashMap’} and ‘void *’)
+   66 |     while(map[pos] != NULL)
+      |           ~~~~~~~~ ^~
+      |              |
+      |              HashMap {aka struct HashMap}
+hashmap.c:71:16: error: incompatible types when assigning to type ‘HashMap’ {aka ‘struct HashMap’} from type ‘Pair *’
+   71 |     map[pos] = x;
+      |                ^
+hashmap.c:72:18: error: assignment to ‘long int’ from ‘Pair *’ makes integer from pointer without a cast [-Wint-conversion]
+   72 |     map->current = x;
+      |                  ^
+be28d1a
