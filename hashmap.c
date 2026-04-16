@@ -46,7 +46,11 @@ int is_equal(void* key1, void* key2){
 
 HashMap * createMap(long capacity) 
 {
-    HashMap *map = (HashMap *) calloc(capacity, sizeof(HashMap));
+    HashMap map;
+    Pair map->buckets = (Pair *) calloc(capacity, sizeof(Pair));
+    map->size = 0;
+    map->capacity = capacity;
+    map->current =0;
     return map;
 }
 
