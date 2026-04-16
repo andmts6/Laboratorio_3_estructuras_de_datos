@@ -175,3 +175,13 @@ hashmap.c:50:18: error: assignment to ‘Pair **’ from incompatible pointer ty
    50 |     map->buckets = (Pair *) calloc(capacity, sizeof(Pair));
       |                  ^
 530b265
+Thu Apr 16 08:31:56 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:50:22: error: incompatible types when assigning to type ‘Pair’ from type ‘Pair *’
+   50 |     **map->buckets = (Pair *) calloc(capacity, sizeof(Pair));
+      |                      ^
+7595a5a
