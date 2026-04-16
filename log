@@ -140,3 +140,14 @@ hashmap.c:50:14: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__at
       |              ^~
 hashmap.c:50:14: error: expected expression before ‘->’ token
 23cb44e
+Thu Apr 16 08:30:53 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:50:15: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘->’ token
+   50 |     Pair **map->buckets = (Pair *) calloc(capacity, sizeof(Pair));
+      |               ^~
+hashmap.c:50:15: error: expected expression before ‘->’ token
+ae51128
