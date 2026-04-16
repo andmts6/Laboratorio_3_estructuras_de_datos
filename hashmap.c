@@ -119,7 +119,7 @@ void eraseMap(HashMap * map,  char * key) {
 
 Pair * firstMap(HashMap * map) 
 {
-    map->current = 0
+    map->current = 0;
     return map->buckets[0];
 }
 
