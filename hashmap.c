@@ -65,6 +65,7 @@ void insertMap(HashMap * map, char * key, void * value)
     long pos = hash(key, map->capacity);
     while(map->buckets[pos] != NULL)
         {    
+            if(pos == map->capacity) pos=0;
             pos ++;
         }
     map->buckets[pos] = x;
