@@ -346,3 +346,20 @@ Thu Apr 16 08:54:12 PM UTC 2026:
  tests:  8|3
 total_score: 30/60
 428d777
+Thu Apr 16 08:58:33 PM UTC 2026: 
+ hashmap.c | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘firstMap’:
+hashmap.c:122:21: error: expected ‘;’ before ‘return’
+  122 |     map->current = 0
+      |                     ^
+      |                     ;
+  123 |     return map->buckets[0];
+      |     ~~~~~~           
+hashmap.c:124:1: error: control reaches end of non-void function [-Werror=return-type]
+  124 | }
+      | ^
+cc1: all warnings being treated as errors
+34299dd
