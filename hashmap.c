@@ -97,9 +97,9 @@ Pair * searchMap(HashMap * map,  char * key)
                 return map->buckets[pos];
             }
             if(pos == (map->capacity-1)) pos=-1;
-            pos ++;
-            
+            pos ++;   
         }
+    return NULL;
 }
 
 // 4. Implemente la función void eraseMap(HashMap * map, char * key). 
