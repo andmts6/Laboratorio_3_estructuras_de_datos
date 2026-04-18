@@ -127,12 +127,13 @@ Pair * firstMap(HashMap * map)
 {    
     long pos =0;
     if(map->size ==0) return NULL;
-    while(map->buckets[pos] ==NULL)
+    for(long pos=0;pos<map->capacity;pos++)
         {
-            pos ++;
+            if(map->buckets[pos] !=NULL)
+                map->current = pos
+                return map->buckets[pos];
         }
-    map->current =pos;
-    return map->buckets[pos];
+    return NULL;n
 }
 
 Pair * nextMap(HashMap * map) 

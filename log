@@ -537,3 +537,31 @@ Sat Apr 18 07:21:34 PM UTC 2026:
  tests:  12|2
 total_score: 40/60
 9e18668
+Sat Apr 18 07:25:48 PM UTC 2026: 
+ hashmap.c | 9 +++++----
+ 1 file changed, 5 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘firstMap’:
+hashmap.c:133:35: error: expected ‘;’ before ‘return’
+  133 |                 map->current = pos
+      |                                   ^
+      |                                   ;
+  134 |                 return map->buckets[pos];
+      |                 ~~~~~~             
+hashmap.c:136:17: error: ‘n’ undeclared (first use in this function); did you mean ‘yn’?
+  136 |     return NULL;n
+      |                 ^
+      |                 yn
+hashmap.c:136:17: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:136:18: error: expected ‘;’ before ‘}’ token
+  136 |     return NULL;n
+      |                  ^
+      |                  ;
+  137 | }
+      | ~                 
+hashmap.c:128:10: error: unused variable ‘pos’ [-Werror=unused-variable]
+  128 |     long pos =0;
+      |          ^~~
+cc1: all warnings being treated as errors
+d04d8a6
