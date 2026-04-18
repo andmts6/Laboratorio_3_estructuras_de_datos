@@ -125,6 +125,7 @@ Pair * firstMap(HashMap * map)
             pos++;
         }
     map->current = pos;
+    printf("%d", pos);
     return map->buckets[pos];
 }
 

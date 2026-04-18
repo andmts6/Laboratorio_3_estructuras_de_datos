@@ -379,3 +379,17 @@ Sat Apr 18 06:43:03 PM UTC 2026:
  tests:  9|3
 total_score: 30/60
 33f9c32
+Sat Apr 18 06:47:39 PM UTC 2026: 
+ hashmap.c | 1 +
+ 1 file changed, 1 insertion(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘firstMap’:
+hashmap.c:128:14: error: format ‘%d’ expects argument of type ‘int’, but argument 2 has type ‘long int’ [-Werror=format=]
+  128 |     printf("%d", pos);
+      |             ~^   ~~~
+      |              |   |
+      |              int long int
+      |             %ld
+cc1: all warnings being treated as errors
+2e60058
