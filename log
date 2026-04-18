@@ -604,3 +604,19 @@ Sat Apr 18 07:33:36 PM UTC 2026:
  tests:  13|2
 total_score: 40/60
 1fd0f16
+Sat Apr 18 07:38:00 PM UTC 2026: 
+ hashmap.c | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘nextMap’:
+hashmap.c:145:33: error: ‘pos’ undeclared (first use in this function); did you mean ‘po’?
+  145 |     for(long po= map->current+1;pos< map->capacity;pos++)
+      |                                 ^~~
+      |                                 po
+hashmap.c:145:33: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:145:14: error: unused variable ‘po’ [-Werror=unused-variable]
+  145 |     for(long po= map->current+1;pos< map->capacity;pos++)
+      |              ^~
+cc1: all warnings being treated as errors
+a330314
