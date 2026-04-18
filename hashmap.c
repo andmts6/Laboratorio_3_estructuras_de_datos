@@ -122,7 +122,8 @@ Pair * firstMap(HashMap * map)
     long pos =0;
     while(map->buckets[pos] ==NULL)
         {
-            pos++;
+            if(pos == (map->capacity-1)) pos=-1;
+            pos ++;
         }
     map->current = pos;
     printf("%ld", pos);
