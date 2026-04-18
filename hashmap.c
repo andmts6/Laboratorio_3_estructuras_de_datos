@@ -111,7 +111,7 @@ Pair * searchMap(HashMap * map,  char * key)
 void eraseMap(HashMap * map,  char * key) 
 {    
     Pair *pair = searchMap(map,key);
-    pair->data = NULL;
+    pair->value = NULL;
     pair->key=NULL;
     map->size -=1;
 }
