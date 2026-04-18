@@ -126,7 +126,7 @@ void eraseMap(HashMap * map,  char * key)
 Pair * firstMap(HashMap * map) 
 {    
     long pos =0;
-    if(map->size ==0) return NULL
+    if(map->size ==0) return NULL;
     while(map->buckets[pos] ==NULL)
         {
             pos ++;
