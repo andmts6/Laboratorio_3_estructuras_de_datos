@@ -134,9 +134,7 @@ Pair * firstMap(HashMap * map)
 
 Pair * nextMap(HashMap * map) 
 {
-    Pair *siguiente = map->buckets[map->current+1];
-    map->current ++;
-    return siguiente;
+    
 }
 
 

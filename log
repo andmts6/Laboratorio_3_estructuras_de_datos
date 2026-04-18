@@ -466,3 +466,14 @@ Sat Apr 18 07:00:33 PM UTC 2026:
  tests:  9|3
 total_score: 30/60
 c527543
+Sat Apr 18 07:04:04 PM UTC 2026: 
+ hashmap.c | 4 +---
+ 1 file changed, 1 insertion(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘nextMap’:
+hashmap.c:138:1: error: control reaches end of non-void function [-Werror=return-type]
+  138 | }
+      | ^
+cc1: all warnings being treated as errors
+7b32a57
