@@ -129,8 +129,11 @@ Pair * firstMap(HashMap * map)
     for(long pos=0;pos<map->capacity;pos++)
         {
             if(map->buckets[pos] !=NULL)
-                map->current = pos;
-                return map->buckets[pos];
+                {
+                    map->current = pos;
+                
+                    return map->buckets[pos];
+                }
         }
     return NULL;
 }
