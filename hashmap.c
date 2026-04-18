@@ -112,7 +112,6 @@ void eraseMap(HashMap * map,  char * key)
 {    
     Pair *pair = searchMap(map,key);
     pair->value = NULL;
-    pair->key=NULL;
     map->size -=1;
 }
 
