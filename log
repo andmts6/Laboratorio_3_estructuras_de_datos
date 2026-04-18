@@ -651,3 +651,9 @@ hashmap.c:178:88: error: invalid type argument of ‘->’ (have ‘Pair’)
   178 |             if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
       |                                                                                        ^~
 cd8bdcb
+Sat Apr 18 08:20:34 PM UTC 2026: 
+ hashmap.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+ tests:  17|0
+total_score: 60/60
+a9de733

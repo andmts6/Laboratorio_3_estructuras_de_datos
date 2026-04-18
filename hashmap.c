@@ -167,7 +167,7 @@ Pair * nextMap(HashMap * map)
 void enlarge(HashMap * map) 
 {
     enlarge_called = 1; //no borrar (testing purposes)
-    Pair *old_busckets = map->buckets;
+    Pair **old_busckets = map->buckets;
 
     Pair **nuevo_buckets = (Pair **) calloc (map->capacity *2, sizeof(Pair *));
     map->buckets = nuevo_buckets;
@@ -175,7 +175,7 @@ void enlarge(HashMap * map)
     map->capacity *= 2;
     for(long i=0; i<map->capacity/2;i++)
         {
-            if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
+            if(old_busckets[i]!=NULL) insertMap(map, old_busckets[i]->key, old_busckets[i]->value);
         }
 
     
