@@ -120,14 +120,15 @@ void eraseMap(HashMap * map,  char * key) {
 Pair * firstMap(HashMap * map) 
 {    
     long pos =0;
-    while(map->buckets[pos] ==NULL)
+    while(pos < map->capacity)
         {
-            if(pos == (map->capacity-1)) pos=-1;
+            if(map->buckets[pos] !=NULL)
+            {
+                map->current = pos;
+                return map->buckets[pos];
+            }
             pos ++;
-        }
-    map->current = pos;
-    printf("%ld", pos);
-    return map->buckets[pos];
+        }n
 }
 
 Pair * nextMap(HashMap * map) {
