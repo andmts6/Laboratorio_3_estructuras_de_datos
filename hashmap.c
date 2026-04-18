@@ -129,6 +129,7 @@ Pair * firstMap(HashMap * map)
             }
             pos ++;
         }
+    return NULL;
 }
 
 Pair * nextMap(HashMap * map) {
