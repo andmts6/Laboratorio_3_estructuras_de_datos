@@ -142,7 +142,7 @@ Pair * nextMap(HashMap * map)
 {
     if(map->size ==0) return NULL;
     
-    for(long po= map->current+1;pos< map->capacity;pos++)
+    for(long pos= map->current+1;pos< map->capacity;pos++)
         {
             if(map->buckets[pos] !=NULL &&map->buckets[pos]->key !=NULL)
                 {
