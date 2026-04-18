@@ -565,3 +565,16 @@ hashmap.c:128:10: error: unused variable ‘pos’ [-Werror=unused-variable]
       |          ^~~
 cc1: all warnings being treated as errors
 d04d8a6
+Sat Apr 18 07:26:04 PM UTC 2026: 
+ hashmap.c | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘firstMap’:
+hashmap.c:132:35: error: expected ‘;’ before ‘return’
+  132 |                 map->current = pos
+      |                                   ^
+      |                                   ;
+  133 |                 return map->buckets[pos];
+      |                 ~~~~~~             
+1e8363c
