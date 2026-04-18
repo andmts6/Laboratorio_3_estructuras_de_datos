@@ -444,3 +444,19 @@ Sat Apr 18 06:56:02 PM UTC 2026:
  tests:  9|3
 total_score: 30/60
 751979f
+Sat Apr 18 07:00:09 PM UTC 2026: 
+ hashmap.c | 8 +++++---
+ 1 file changed, 5 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘nextMap’:
+hashmap.c:137:5: error: ‘siguiente’ undeclared (first use in this function); did you mean ‘sigevent’?
+  137 |     siguiente = map->buckets[map->current+1];
+      |     ^~~~~~~~~
+      |     sigevent
+hashmap.c:137:5: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:140:1: error: control reaches end of non-void function [-Werror=return-type]
+  140 | }
+      | ^
+cc1: all warnings being treated as errors
+559aa8c

@@ -132,9 +132,11 @@ Pair * firstMap(HashMap * map)
     return NULL;
 }
 
-Pair * nextMap(HashMap * map) {
-
-    return NULL;
+Pair * nextMap(HashMap * map) 
+{
+    siguiente = map->buckets[map->current+1];
+    map->current ++;
+    return siguiente;
 }
 
 
