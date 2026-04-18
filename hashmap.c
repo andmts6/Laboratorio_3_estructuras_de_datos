@@ -129,6 +129,7 @@ Pair * firstMap(HashMap * map)
             }
             pos ++;
         }
+    map->current = -1;
     return NULL;
 }
 
