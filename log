@@ -626,3 +626,28 @@ Sat Apr 18 07:38:11 PM UTC 2026:
  tests:  16|1
 total_score: 50/60
 659fbbb
+Sat Apr 18 08:18:48 PM UTC 2026: 
+ hashmap.c | 15 ++++++++++++++-
+ 1 file changed, 14 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘enlarge’:
+hashmap.c:170:26: error: initialization of ‘Pair *’ from incompatible pointer type ‘Pair **’ [-Wincompatible-pointer-types]
+  170 |     Pair *old_busckets = map->buckets;
+      |                          ^~~
+hashmap.c:178:31: error: invalid operands to binary != (have ‘Pair’ and ‘void *’)
+  178 |             if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
+      |                ~~~~~~~~~~~~~~~^~
+      |                            |
+      |                            Pair
+hashmap.c:178:39: error: implicit declaration of function ‘insert’; did you mean ‘insertMap’? [-Wimplicit-function-declaration]
+  178 |             if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
+      |                                       ^~~~~~
+      |                                       insertMap
+hashmap.c:178:66: error: invalid type argument of ‘->’ (have ‘Pair’)
+  178 |             if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
+      |                                                                  ^~
+hashmap.c:178:88: error: invalid type argument of ‘->’ (have ‘Pair’)
+  178 |             if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
+      |                                                                                        ^~
+cd8bdcb

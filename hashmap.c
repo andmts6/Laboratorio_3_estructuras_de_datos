@@ -131,7 +131,6 @@ Pair * firstMap(HashMap * map)
             if(map->buckets[pos] !=NULL &&map->buckets[pos]->key !=NULL)
                 {
                     map->current = pos;
-                
                     return map->buckets[pos];
                 }
         }
@@ -141,7 +140,6 @@ Pair * firstMap(HashMap * map)
 Pair * nextMap(HashMap * map) 
 {
     if(map->size ==0) return NULL;
-    
     for(long pos= map->current+1;pos< map->capacity;pos++)
         {
             if(map->buckets[pos] !=NULL &&map->buckets[pos]->key !=NULL)
@@ -166,9 +164,22 @@ Pair * nextMap(HashMap * map)
 //   d - Inicialice size a 0.
 //   e - Inserte los elementos válidos del arreglo old_buckets en el mapa (use la función insertMap que ya implementó).
 
-void enlarge(HashMap * map) {
+void enlarge(HashMap * map) 
+{
     enlarge_called = 1; //no borrar (testing purposes)
+    Pair *old_busckets = map->buckets;
 
+    Pair **nuevo_buckets = (Pair **) calloc (map->capacity *2, sizeof(Pair *));
+    map->buckets = nuevo_buckets;
+    map->size = 0;
+    map->capacity *= 2;
+    for(long i=0; i<map->capacity/2;i++)
+        {
+            if(old_busckets[i]!=NULL) insert(map, old_busckets[i]->key, old_busckets[i]->value);
+        }
+
+    
+    
 
 }
 
