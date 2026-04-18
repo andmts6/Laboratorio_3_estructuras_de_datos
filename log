@@ -521,3 +521,13 @@ Sat Apr 18 07:15:23 PM UTC 2026:
  tests:  12|2
 total_score: 40/60
 cbda24f
+Sat Apr 18 07:21:20 PM UTC 2026: 
+ hashmap.c | 12 ++++--------
+ 1 file changed, 4 insertions(+), 8 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘firstMap’:
+hashmap.c:130:5: error: expected ‘;’ before ‘while’
+  130 |     while(map->buckets[pos] ==NULL)
+      |     ^~~~~
+be52a9a
